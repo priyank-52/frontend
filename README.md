@@ -66,6 +66,8 @@
     </style>
 </head>
 <body>
+    
+</body>
 
     <div class="card">
         <div class="shop-icon">🛒</div>
